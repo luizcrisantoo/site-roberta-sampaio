@@ -1,0 +1,9 @@
+/* Paleta da Roberta Sampaio: azul e dourado da logo */
+:root {
+  --brand: #3f4a7a; --brand-strong: #323b63; --brand-deep: #242b49; --gold: #ecd9b0; --accent: #c09a55; --wine: #161b30; --wine-deep: #0f1322;
+  --bg-1: #f9fafc; --bg-2: #eff1f7; --bg-3: #dfe3ee; --bg-4: #323b63; --bg-5: #283152; --bg-6: #242b49; --bg-7: #171d33;
+  --text: #1c2030; --text-muted: #4c5165; --text-on-dark: #fbf8f6; --text-on-dark-muted: #dce0ee; --line: #e2e5ee;
+  --font-title: 'Marcellus', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
